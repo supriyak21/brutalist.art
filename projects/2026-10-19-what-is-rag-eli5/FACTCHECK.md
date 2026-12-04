@@ -12,7 +12,7 @@ are labeled so on screen.
 | Python | 3.13.1, standard library only (`json`, `urllib`) |
 | Model | `llama3.2:latest` via local `ollama` 0.6.4 — 3.2B params, Q4_K_M, digest `a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72`. Free, runs locally, no key |
 | Settings | `temperature: 0`, `seed: 6`, `stream: false` (in `py/rag.py`) |
-| Repeatability | All four scripts run twice on 2026-12-03; second-run outputs (`_sanity/*.run2`) are byte-identical to `py/*.out` |
+| Repeatability | Deterministic: `temperature: 0` and a fixed `seed` mean the same model gives the same answer every time. To verify, run each `py/*.py` yourself (needs local `ollama` with the `llama3.2` digest above) and compare its output to the saved `py/*.out` — they match byte for byte (re-checked 2026-12-04) |
 | Code width | Every line of every `py/*.py` ≤ 35 characters, so the code cards show it verbatim |
 
 ## Claim-by-claim
