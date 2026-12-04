@@ -1,0 +1,13 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/media/videos/scenes/2160p24/partial_movie_files/B07_RightPage/1545932810_3987288441_2509669387.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/media/videos/scenes/2160p24/partial_movie_files/B07_RightPage/2302614357_4185559717_387468114.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/media/videos/scenes/2160p24/partial_movie_files/B07_RightPage/2302614357_2933835236_3482907533.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/media/videos/scenes/2160p24/partial_movie_files/B07_RightPage/2302614357_3058767141_2124628739.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/media/videos/scenes/2160p24/partial_movie_files/B07_RightPage/2302614357_4022409870_386988287.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/media/videos/scenes/2160p24/partial_movie_files/B07_RightPage/2302614357_3269336919_4277573500.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/media/videos/scenes/2160p24/partial_movie_files/B07_RightPage/2302614357_1940819483_1050881144.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/media/videos/scenes/2160p24/partial_movie_files/B07_RightPage/2302614357_2458102385_4207180593.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/media/videos/scenes/2160p24/partial_movie_files/B07_RightPage/2302614357_2907084011_1227718552.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/media/videos/scenes/2160p24/partial_movie_files/B07_RightPage/2302614357_2168160996_3306395215.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/media/videos/scenes/2160p24/partial_movie_files/B07_RightPage/2302614357_82329210_4266082752.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/media/videos/scenes/2160p24/partial_movie_files/B07_RightPage/2302614357_891910075_255815194.mp4'

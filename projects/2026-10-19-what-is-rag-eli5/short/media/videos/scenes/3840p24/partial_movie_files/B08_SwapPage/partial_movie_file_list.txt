@@ -1,0 +1,12 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/short/media/videos/scenes/3840p24/partial_movie_files/B08_SwapPage/775323591_3296552533_3955160961.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/short/media/videos/scenes/3840p24/partial_movie_files/B08_SwapPage/3895324699_274592718_2390620638.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/short/media/videos/scenes/3840p24/partial_movie_files/B08_SwapPage/3895324699_3933900270_4118207741.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/short/media/videos/scenes/3840p24/partial_movie_files/B08_SwapPage/3895324699_2400286701_3838670951.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/short/media/videos/scenes/3840p24/partial_movie_files/B08_SwapPage/3895324699_2987765774_2361156287.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/short/media/videos/scenes/3840p24/partial_movie_files/B08_SwapPage/3895324699_114960874_2248178657.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/short/media/videos/scenes/3840p24/partial_movie_files/B08_SwapPage/3895324699_4027624222_1603084722.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/short/media/videos/scenes/3840p24/partial_movie_files/B08_SwapPage/3895324699_2699936707_4138747511.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/short/media/videos/scenes/3840p24/partial_movie_files/B08_SwapPage/3895324699_950142842_3465860239.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/short/media/videos/scenes/3840p24/partial_movie_files/B08_SwapPage/3895324699_71681690_3945401699.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-10-19-what-is-rag-eli5/short/media/videos/scenes/3840p24/partial_movie_files/B08_SwapPage/3895324699_3177588109_25336348.mp4'
