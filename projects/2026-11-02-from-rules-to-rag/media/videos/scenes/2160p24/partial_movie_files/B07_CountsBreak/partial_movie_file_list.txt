@@ -1,0 +1,12 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B07_CountsBreak/1545932810_2889380018_1142990517.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B07_CountsBreak/2302614357_886224658_1439754240.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B07_CountsBreak/2302614357_1693645996_2829951587.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B07_CountsBreak/2302614357_2128626769_3516911130.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B07_CountsBreak/2302614357_282630815_4179403865.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B07_CountsBreak/2302614357_3331150061_2033251352.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B07_CountsBreak/2302614357_3670406462_3576738422.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B07_CountsBreak/2302614357_2974963042_2696056204.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B07_CountsBreak/2302614357_4044616902_2242288049.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B07_CountsBreak/2302614357_1824901784_3016394773.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B07_CountsBreak/2302614357_127430592_4138434214.mp4'

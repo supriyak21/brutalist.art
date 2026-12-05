@@ -1,0 +1,12 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/short/media/videos/scenes/3840p24/partial_movie_files/B10_Scale/775323591_1465604466_985033168.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/short/media/videos/scenes/3840p24/partial_movie_files/B10_Scale/3895324699_238654433_3782473121.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/short/media/videos/scenes/3840p24/partial_movie_files/B10_Scale/3895324699_1099675288_2534993425.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/short/media/videos/scenes/3840p24/partial_movie_files/B10_Scale/3895324699_3309326859_883229555.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/short/media/videos/scenes/3840p24/partial_movie_files/B10_Scale/3895324699_2444987823_828948534.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/short/media/videos/scenes/3840p24/partial_movie_files/B10_Scale/3895324699_2225234314_428900322.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/short/media/videos/scenes/3840p24/partial_movie_files/B10_Scale/3895324699_2653271108_3602225757.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/short/media/videos/scenes/3840p24/partial_movie_files/B10_Scale/3895324699_3662344238_2158659907.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/short/media/videos/scenes/3840p24/partial_movie_files/B10_Scale/3895324699_3758021_1569955044.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/short/media/videos/scenes/3840p24/partial_movie_files/B10_Scale/3895324699_2184165843_1035536692.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/short/media/videos/scenes/3840p24/partial_movie_files/B10_Scale/3895324699_2159897420_2614780767.mp4'

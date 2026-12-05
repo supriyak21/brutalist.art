@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B11_TheChain/1545932810_1403325597_2445575313.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B11_TheChain/2302614357_3942745273_1507802173.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B11_TheChain/2302614357_713104529_1312742504.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B11_TheChain/2302614357_3544851583_2283793965.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B11_TheChain/2302614357_3693469955_3790161804.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B11_TheChain/2302614357_3329328162_3147948294.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B11_TheChain/2302614357_1148399097_3037304444.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B11_TheChain/2302614357_768476286_364595276.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-02-from-rules-to-rag/media/videos/scenes/2160p24/partial_movie_files/B11_TheChain/2302614357_3651590883_1366193464.mp4'
