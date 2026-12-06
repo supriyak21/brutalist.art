@@ -1,0 +1,13 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B01_SameTone/775323591_3290063485_601501269.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B01_SameTone/3895324699_200879004_3390795641.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B01_SameTone/3895324699_3980145304_3805535264.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B01_SameTone/3895324699_4032573219_225676710.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B01_SameTone/3895324699_3935312180_4276806193.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B01_SameTone/3895324699_786407355_1420615417.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B01_SameTone/3895324699_3268615976_4222036750.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B01_SameTone/3895324699_1844160636_2700321167.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B01_SameTone/3895324699_2128543751_596157311.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B01_SameTone/3895324699_13676065_545547621.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B01_SameTone/3895324699_841270750_2687913766.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B01_SameTone/3895324699_891910075_4097534777.mp4'

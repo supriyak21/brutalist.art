@@ -1,0 +1,11 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B09_TenDraws/775323591_2309154854_801874999.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B09_TenDraws/3895324699_3602856249_932917917.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B09_TenDraws/3895324699_3398859294_2643258487.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B09_TenDraws/3895324699_415874195_569735590.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B09_TenDraws/3895324699_1605022725_4292015405.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B09_TenDraws/3895324699_3226990927_419731304.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B09_TenDraws/3895324699_1842294830_1791350477.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B09_TenDraws/3895324699_832425041_1980380367.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B09_TenDraws/3895324699_2343808283_2634989244.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B09_TenDraws/3895324699_65444447_2293091655.mp4'

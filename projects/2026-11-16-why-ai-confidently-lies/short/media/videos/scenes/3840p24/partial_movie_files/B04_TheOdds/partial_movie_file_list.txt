@@ -1,0 +1,13 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B04_TheOdds/775323591_2074308356_2027986764.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B04_TheOdds/3895324699_3448758208_2612142613.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B04_TheOdds/3895324699_1490554456_2947696554.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B04_TheOdds/3895324699_3200726948_4096298534.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B04_TheOdds/3895324699_3309724351_1473998040.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B04_TheOdds/3895324699_1798967262_3639450843.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B04_TheOdds/3895324699_2773244370_2354282869.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B04_TheOdds/3895324699_3027888662_1582711187.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B04_TheOdds/3895324699_3515748822_1852250765.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B04_TheOdds/3895324699_640565191_3393894544.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B04_TheOdds/3895324699_3714922811_3027256344.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-16-why-ai-confidently-lies/short/media/videos/scenes/3840p24/partial_movie_files/B04_TheOdds/3895324699_2539176551_2160416749.mp4'
