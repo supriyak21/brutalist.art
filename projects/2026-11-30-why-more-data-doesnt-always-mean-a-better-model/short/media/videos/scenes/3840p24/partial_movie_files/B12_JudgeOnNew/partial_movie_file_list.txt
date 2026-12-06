@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-30-why-more-data-doesnt-always-mean-a-better-model/short/media/videos/scenes/3840p24/partial_movie_files/B12_JudgeOnNew/775323591_1902370221_2926143492.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-30-why-more-data-doesnt-always-mean-a-better-model/short/media/videos/scenes/3840p24/partial_movie_files/B12_JudgeOnNew/3895324699_4161695478_3900759704.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-30-why-more-data-doesnt-always-mean-a-better-model/short/media/videos/scenes/3840p24/partial_movie_files/B12_JudgeOnNew/3895324699_3702736877_2173471818.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-30-why-more-data-doesnt-always-mean-a-better-model/short/media/videos/scenes/3840p24/partial_movie_files/B12_JudgeOnNew/3895324699_35840788_722445426.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-30-why-more-data-doesnt-always-mean-a-better-model/short/media/videos/scenes/3840p24/partial_movie_files/B12_JudgeOnNew/3895324699_2077460451_4248441147.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-30-why-more-data-doesnt-always-mean-a-better-model/short/media/videos/scenes/3840p24/partial_movie_files/B12_JudgeOnNew/3895324699_920507120_793653547.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-30-why-more-data-doesnt-always-mean-a-better-model/short/media/videos/scenes/3840p24/partial_movie_files/B12_JudgeOnNew/3895324699_1897217691_1293711875.mp4'
