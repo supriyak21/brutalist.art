@@ -1,0 +1,9 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-23-the-99-percent-accuracy-trap/short/media/videos/scenes/3840p24/partial_movie_files/B11_TradeOff/775323591_2862890053_4002797601.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-23-the-99-percent-accuracy-trap/short/media/videos/scenes/3840p24/partial_movie_files/B11_TradeOff/3895324699_1791898841_1136729061.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-23-the-99-percent-accuracy-trap/short/media/videos/scenes/3840p24/partial_movie_files/B11_TradeOff/3895324699_1656453766_2759008074.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-23-the-99-percent-accuracy-trap/short/media/videos/scenes/3840p24/partial_movie_files/B11_TradeOff/3895324699_2026788625_3750063450.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-23-the-99-percent-accuracy-trap/short/media/videos/scenes/3840p24/partial_movie_files/B11_TradeOff/3895324699_761268260_781454346.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-23-the-99-percent-accuracy-trap/short/media/videos/scenes/3840p24/partial_movie_files/B11_TradeOff/3895324699_1191236560_1716293068.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-23-the-99-percent-accuracy-trap/short/media/videos/scenes/3840p24/partial_movie_files/B11_TradeOff/3895324699_3737105350_2055340392.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-23-the-99-percent-accuracy-trap/short/media/videos/scenes/3840p24/partial_movie_files/B11_TradeOff/3895324699_892909424_3493863192.mp4'
