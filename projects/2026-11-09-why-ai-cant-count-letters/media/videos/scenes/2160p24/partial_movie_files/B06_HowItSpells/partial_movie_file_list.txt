@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-09-why-ai-cant-count-letters/media/videos/scenes/2160p24/partial_movie_files/B06_HowItSpells/1545932810_1297674329_2445575313.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-09-why-ai-cant-count-letters/media/videos/scenes/2160p24/partial_movie_files/B06_HowItSpells/2302614357_645798811_3934488439.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-09-why-ai-cant-count-letters/media/videos/scenes/2160p24/partial_movie_files/B06_HowItSpells/2302614357_2009058556_690315616.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-09-why-ai-cant-count-letters/media/videos/scenes/2160p24/partial_movie_files/B06_HowItSpells/2302614357_4141230734_2422597774.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-09-why-ai-cant-count-letters/media/videos/scenes/2160p24/partial_movie_files/B06_HowItSpells/2302614357_202296178_1732288123.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-09-why-ai-cant-count-letters/media/videos/scenes/2160p24/partial_movie_files/B06_HowItSpells/2302614357_3388578167_1014377683.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-09-why-ai-cant-count-letters/media/videos/scenes/2160p24/partial_movie_files/B06_HowItSpells/2302614357_1204201326_694655524.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-09-why-ai-cant-count-letters/media/videos/scenes/2160p24/partial_movie_files/B06_HowItSpells/2302614357_3641237399_42734851.mp4'
+file 'file:/Users/supriyakushwaha/Documents/ai1-cli/brutalist.art/projects/2026-11-09-why-ai-cant-count-letters/media/videos/scenes/2160p24/partial_movie_files/B06_HowItSpells/2302614357_3673770185_1446189241.mp4'
